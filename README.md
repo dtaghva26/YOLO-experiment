@@ -45,8 +45,8 @@ Rather than relying solely on default inference settings (`conf=0.25`, `imgsz=64
 ### Installation
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/yolo-dense-scene-benchmark.git
-cd yolo-dense-scene-benchmark
+git clone https://github.com/dtaghva26/YOLO-experiment.git
+cd YOLO-experiment
 pip install ultralytics opencv-python matplotlib numpy
 ```
 
